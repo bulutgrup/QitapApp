@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qitap - Dijital Kitap Rafınız</title>
+    <meta name="description" content="Okuma alışkanlığınızı zirveye taşıyın! Qitap uygulaması ile okuduğunuz kitapları takip edin, hedefler belirleyin ve başarı ödüllerinin kilidini açın.">
+    <link rel="icon" type="image/png" href="./assets/logo.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Icons (Phosphor Icons) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <!-- Background Elements for Light Glassmorphism -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+    <div class="bg-shape shape-3"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo-link">
+                <img src="./assets/logo.png" alt="Qitap Logo" class="nav-logo">
+                <span class="logo-text">Qitap</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#features">Özellikler</a></li>
+                <li><a href="#how-it-works">Nasıl Çalışır?</a></li>
+                <li><a href="#download" class="btn-primary-sm">Uygulamayı İndir</a></li>
+            </ul>
+
+            <button class="mobile-menu-btn" aria-label="Menüyü Aç">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-container">
+            <div class="hero-content reveal">
+                <div class="hero-badge">Yeni Versiyon Yayında 🎉</div>
+                <h1 class="hero-title">Okuma Alışkanlığın İçin <br> <span class="highlight">Dijital Rafın</span></h1>
+                <p class="hero-subtitle">
+                    Daha fazla kitap okuyun, hedefler belirleyin ve başarılarınızı takip edin. Qitap, okuma deneyiminizi tamamen baştan yaratmak için cep telefonunuzda.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#" class="store-badge">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play">
+                    </a>
+                    <a href="#" class="store-badge">
+                        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
+                    </a>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat"><i class="ph-fill ph-star"></i> 4.9/5 Puan</div>
+                    <div class="stat"><i class="ph-fill ph-users"></i> 10B+ Okur</div>
+                </div>
+            </div>
+            
+            <div class="hero-image reveal delay-1">
+                <div class="image-wrapper">
+                    <img src="./assets/mockup.png" alt="Qitap App Mockup" class="mockup-img">
+                    <div class="floating-card float-1">
+                        <i class="ph-fill ph-trophy"></i>
+                        <div>
+                            <h4>Yeni Ödül</h4>
+                            <span>Sayfa Canavarı!</span>
+                        </div>
+                    </div>
+                    <div class="floating-card float-2">
+                        <i class="ph-fill ph-target"></i>
+                        <div>
+                            <h4>Hedef Tamamlandı</h4>
+                            <span>Günde 3 Kitap</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Her Sayfayı <span class="highlight">Değerli Kılın</span></h2>
+                <p>Okuma serüveninize zenginlik katan araçlarla tanışın.</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card reveal delay-1">
+                    <div class="feature-icon"><i class="ph-fill ph-books"></i></div>
+                    <h3>Kişisel Kitaplığınız</h3>
+                    <p>Okuduğunuz ve okuyacağınız kitapları kolayca listeyin. Sayfa sayılarını, okuma tarihlerini ve favori türlerinizi düzenli bir şekilde saklayın.</p>
+                </div>
+                
+                <div class="feature-card reveal delay-2">
+                    <div class="feature-icon"><i class="ph-fill ph-target"></i></div>
+                    <h3>Okuma Hedefleri</h3>
+                    <p>Kendinize günlük, haftalık sayfa veya kitap hedefleri belirleyin. Hedeflerinize ne kadar yaklaştığınızı harika arayüzlerle takip edin.</p>
+                </div>
+                
+                <div class="feature-card reveal delay-3">
+                    <div class="feature-icon"><i class="ph-fill ph-medal"></i></div>
+                    <h3>Başarı Ödülleri</h3>
+                    <p>Ulaştığınız her hedef için özel tasarlanmış başarı rozetleri kazanın. 'Kitap Kurdu' veya 'Sayfa Canavarı' unvanlarını profilinize asın.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof / Showcase -->
+    <section id="how-it-works" class="showcase">
+        <div class="container showcase-container">
+            <div class="showcase-content reveal">
+                <h2>BulutGrup Güvencesiyle <br>Geliştirildi</h2>
+                <p>Uygulamamız sadece okuma alışkanlığınızı artırmakla kalmaz, aynı zamanda gelişmiş istatistik altyapısıyla ne kadar yol kat ettiğinizi verilerle görmenizi sağlar.</p>
+                <ul class="showcase-list">
+                    <li><i class="ph-bold ph-check-circle"></i> Sınırsız kitap ekleme</li>
+                    <li><i class="ph-bold ph-check-circle"></i> Tamamen internetsiz (offline) çalışabilme desteği</li>
+                    <li><i class="ph-bold ph-check-circle"></i> Karanlık ve Aydınlık tema seçenekleri</li>
+                    <li><i class="ph-bold ph-check-circle"></i> Gelişmiş okuma istatistikleri</li>
+                </ul>
+            </div>
+            <div class="showcase-visual reveal delay-1">
+                <div class="gradient-sphere"></div>
+                <div class="stats-glass-card">
+                    <div class="stat-row">
+                        <span>Toplam Sayfa</span>
+                        <h4>5,420</h4>
+                    </div>
+                    <div class="stat-progress">
+                        <div class="progress-bar" style="width: 85%;"></div>
+                    </div>
+                    <div class="stat-row mt-3">
+                        <span>Okunan Kitap</span>
+                        <h4>24</h4>
+                    </div>
+                    <div class="stat-progress">
+                        <div class="progress-bar" style="width: 60%; background: #2563eb;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer CTA -->
+    <footer id="download" class="footer">
+        <div class="container footer-container">
+            <div class="footer-cta reveal">
+                <h2>Hemen Okumaya Başlayın</h2>
+                <p>Binlerce okurun arasına katılın ve kitaplığınızı dijitale taşıyın.</p>
+                <div class="hero-buttons center">
+                    <a href="#" class="store-badge">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play">
+                    </a>
+                    <a href="#" class="store-badge">
+                        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-brand">
+                    <img src="./assets/logo.png" alt="Qitap Logo" class="footer-logo">
+                    <span>Qitap</span>
+                </div>
+                <div class="footer-copyright">
+                    <p>&copy; <span id="year"></span> Qitap. Tüm hakları saklıdır.</p>
+                    <p class="powered-by">Powered by <strong>BulutGrup</strong></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

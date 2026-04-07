@@ -1,0 +1,8 @@
+{
+  "name": "KitabligimApp",
+  "displayName": "Qitap",
+  "react-native-google-mobile-ads": {
+    "android_app_id": "ca-app-pub-8963112813114431~1454541951",
+    "ios_app_id": "ca-app-pub-8963112813114431~1454541951"
+  }
+}
